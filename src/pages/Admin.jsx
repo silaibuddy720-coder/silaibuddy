@@ -1,0 +1,1 @@
+import React from 'react';export default function Admin(){return (<div className='bg-white p-6 rounded card-shadow'><h2 className='text-xl font-semibold text-indigoTrad'>Admin Dashboard</h2><p className='mt-2 text-gray-600'>Approve tailors, manage content (demo).</p></div>);}

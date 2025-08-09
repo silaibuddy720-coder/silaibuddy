@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120"><rect width="100%" height="100%" fill="#fff8f0"/><g transform="translate(20,20)"><path d="M0 60 C40 10, 160 10, 200 60" stroke="#3b185f" stroke-width="6" fill="none" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="600" to="0" dur="4s" repeatCount="indefinite"/></path></g></svg>
